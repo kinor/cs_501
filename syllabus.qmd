@@ -89,17 +89,17 @@ Please note that this schedule is **tentative** and subject to change.
 | 2 | List ADT, Linked lists; Linked List Implementation |
 | 3 | Array List and Amortized Analysis; Stacks and Queues |
 | 4 | Tree Introduction; Tree Theory and Traversal; Tree Search |
-| 5 | Binary Seach Tree, AVL Tree |
-| 6 | AVL Analysis; Btree; Btree Analysis |
-| 7 | Heaps; Heap Analysis|
+| 5 | Binary Seach Tree |
+| 6 | AVL Tree |
+| 7 | AVL Analysis; Btree; Btree Analysis|
 | | Spring Break |
-| 8 | Binary Search Trees; Skip Lists |
-| 9 | Graphs: Breadth-First Search |
-| 10 | Graphs: Breadth-First Search |
-| 11 | Graphs: Depth-First Search |
+| 8 |  Heaps; Heap Analysis|
+| 9 | Disjoint Sets; Disjoint Sets Analysis |
+| 10 | Graphs; Graph Implementation |
+| 11 | Graphs Traversals |
 | 12 | Minimum Spanning Trees |
 | 13 | Dijkstra's Shortest-Path Algorithm |
-| 14 | Minimum Spanning Trees |
+| 14 | Hashing |
 
 ## Course Grade
 
