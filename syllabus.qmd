@@ -81,34 +81,34 @@ assessments complementing bi-weekly homework assignments.
 
 ## Tentative Schedule of Topics
 
-Please note that this schedule is **tentative** and subject to change. The weeks refer to two consecutive class sessions and not to calendar weeks, e.g. Week 1 below includes Wednesday (Sep 6) and Monday (Sep 11).
+Please note that this schedule is **tentative** and subject to change.
 
 | **Week** | **Topics** |
 | -- | -- |
 | 1 | Introduction to C++ for in-class topics |
-| 2 | Linked lists; Stacks & Queues |
-| 3 | Recursion; Binary Trees; |
-| 4 | Divide and Conquer algorithms |
-| 5 | Master Theorem; Quicksort |
-| 6 | Random Quicksort; Hashing |
-| 7 | Heaps |
+| 2 | List ADT, Linked lists; Linked List Implementation |
+| 3 | Array List and Amortized Analysis; Stacks and Queues |
+| 4 | Tree Introduction; Tree Theory and Traversal; Tree Search |
+| 5 | Binary Seach Tree, AVL Tree |
+| 6 | AVL Analysis; Btree; Btree Analysis |
+| 7 | Heaps; Heap Analysis|
 | | Spring Break |
 | 8 | Binary Search Trees; Skip Lists |
 | 9 | Graphs: Breadth-First Search |
-| 10 | Graphs: Depth-First Search |
-| 11 | Dijkstra's Shortest-Path Algorithm |
+| 10 | Graphs: Breadth-First Search |
+| 11 | Graphs: Depth-First Search |
 | 12 | Minimum Spanning Trees |
-| 13 | Recursion; Dynamic Programming |
-| 14 | Sequence Alignment |
+| 13 | Dijkstra's Shortest-Path Algorithm |
+| 14 | Minimum Spanning Trees |
 
 ## Course Grade
 
 The overall grade will be apportioned as follows:
 
--   **15%** for the online midterm exam.
+-   **25%** for the online midterm exam.
 -   **20%** for bi-weekly homework assignments (after dropping the worst score)
--   **20%** for the in-class final exam.
--   **45%** for the in-class assessments.
+-   **25%** for the in-class final exam.
+-   **30%** for the in-class assessments.
 
 Except in the most extenuating circumstances, there will be
 **no makeup** opportunities for in-class assessments and the final exam.
@@ -122,13 +122,13 @@ Affairs](https://studentaffairs.camden.rutgers.edu/) and submit them to me.
 The rubric below is **not rigid**: I often use my discretion to curve the grade based on
 student performance:
 
-- an A grade for overall points above 85%
-- a B+ grade in the range 75 -- 85%
-- a B grade in the range 65 -- 75%
-- a C+ grade in the range 60 -- 65%
-- a C grade in the range 50 -- 60%
+- an A grade for overall points above 90%
+- a B+ grade in the range 85 -- 89%
+- a B grade in the range 80 -- 84%
+- a C+ grade in the range 75 -- 79%
+- a C grade in the range 70 -- 74%
 
-Anything below 50% is considered unsatisfactory (either a D or F grade).
+Anything below 70% is considered unsatisfactory (either a D or F grade).
 
 ## Academic Integrity
 
