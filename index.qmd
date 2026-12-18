@@ -7,7 +7,7 @@ understanding and implementing many commonly used data structures like arrays, l
 tree structures and hash tables. Side by side, the course also serves as an introduction to fundamental techniques and 
 tools for algorithm design and analysis. To implement algorithms and data
 structures, we will use the **Python** programming language along with specific frameworks and
-libraries from the Python ecosystem. 
+libraries from the Python ecosystem. In-class lectures will introduce and use C++ for the introduction of data structures.
 
 ::: {.callout-important}
 This is a hands-on course! It will be taught in a manner that facilitates in-class coding and 
