@@ -1,22 +1,22 @@
 ---
-title: Syllabus (Spring 2024)
+title: Syllabus (Spring 2027)
 ---
 ## Course Information
 | | |
 | -- | -- |
-| **Catalog Number** | 56:198:501 (also cross-listed as 56:219:501 and 56:121:531) |
-| **Instructor** | Sunil Shende |
-| **Schedule** | **W from 6pm to 8:40pm** |
+| **Catalog Number** | 56:198:501:40 and 56:121:531:40 (cross listed as 56.121.531) |
+| **Instructor** | Chad Peiper |
+| **Schedule** | **Monday from 6pm to 8:40pm** |
 | **Classroom** | **BSB-116** [Business and Science Building](https://maps.rutgers.edu/#/?lat=39.948855&lng=-75.123362&selected=7073&sidebar=true&underConstructionState=true&zoom=19) |
-| **Office Hours** | MW on Zoom **from 3pm to 4pm** |
-| **Email** | shende AT camden DOT rutgers DOT edu |
+| **Office Hours** | By appointment only |
+| **Email** | chad DOT peiper AT camden DOT rutgers DOT edu |
 
 
 ## Learning Goals
 
 1. Design, implement and understand operational details behind basic data structures such as
-linked lists, binary search trees, hash tables and skip-lists.
-2. Implement and analyze searching and sorting with appropriate
+linked lists, stack, queues, trees, binary search trees, balanced trees (avl and btree), hash tables, graphs.
+2. Implement and analyze searching and insertion with appropriate
 data structures.
 3. Understand and analyze three fundamental algorithm design paradigms: **divide-and-conquer**,
 **greedy** and **dynamic programming**.
@@ -63,7 +63,7 @@ assessments complementing bi-weekly homework assignments.
     weekend in the form
     of notes, assigned reading and/or videos from the resources, or short videos pre-recorded by me.
 -   Students are expected to complete the assigned reading/viewing
-    **in advance of the Wednesday class sessions**.
+    **in advance of the Monday class sessions**.
 -   Each class session will consist of a sequence of activities including student-led
     discussions on that week's assigned readings/videos, problem-solving (theory and coding)
     tied to the specific learning objectives for that week, and two or three in-class assessments
@@ -85,9 +85,9 @@ Please note that this schedule is **tentative** and subject to change. The weeks
 
 | **Week** | **Topics** |
 | -- | -- |
-| 1 | Python warmup; Summations; Arrays; Asymptotic Notation |
+| 1 | Introduction to C++ for in-class topics |
 | 2 | Linked lists; Stacks & Queues |
-| 3 | Recursion; Binary Trees; Mergesort |
+| 3 | Recursion; Binary Trees; |
 | 4 | Divide and Conquer algorithms |
 | 5 | Master Theorem; Quicksort |
 | 6 | Random Quicksort; Hashing |
