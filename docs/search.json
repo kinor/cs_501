@@ -39,7 +39,7 @@
     "href": "syllabus.html#tentative-schedule-of-topics",
     "title": "Syllabus (Spring 2027)",
     "section": "Tentative Schedule of Topics",
-    "text": "Tentative Schedule of Topics\nPlease note that this schedule is tentative and subject to change.\n\n\n\nWeek\nTopics\n\n\n\n\n1\nIntroduction to C++ for in-class topics\n\n\n2\nList ADT, Linked lists; Linked List Implementation\n\n\n3\nArray List and Amortized Analysis; Stacks and Queues\n\n\n4\nTree Introduction; Tree Theory and Traversal; Tree Search\n\n\n5\nBinary Seach Tree, AVL Tree\n\n\n6\nAVL Analysis; Btree; Btree Analysis\n\n\n7\nHeaps; Heap Analysis\n\n\n\nSpring Break\n\n\n8\nBinary Search Trees; Skip Lists\n\n\n9\nGraphs: Breadth-First Search\n\n\n10\nGraphs: Breadth-First Search\n\n\n11\nGraphs: Depth-First Search\n\n\n12\nMinimum Spanning Trees\n\n\n13\nDijkstra’s Shortest-Path Algorithm\n\n\n14\nMinimum Spanning Trees"
+    "text": "Tentative Schedule of Topics\nPlease note that this schedule is tentative and subject to change.\n\n\n\nWeek\nTopics\n\n\n\n\n1\nIntroduction to C++ for in-class topics\n\n\n2\nList ADT, Linked lists; Linked List Implementation\n\n\n3\nArray List and Amortized Analysis; Stacks and Queues\n\n\n4\nTree Introduction; Tree Theory and Traversal; Tree Search\n\n\n5\nBinary Seach Tree\n\n\n6\nAVL Tree\n\n\n7\nAVL Analysis; Btree; Btree Analysis\n\n\n\nSpring Break\n\n\n8\nHeaps; Heap Analysis\n\n\n9\nDisjoint Sets; Disjoint Sets Analysis\n\n\n10\nGraphs; Graph Implementation\n\n\n11\nGraphs Traversals\n\n\n12\nMinimum Spanning Trees\n\n\n13\nDijkstra’s Shortest-Path Algorithm\n\n\n14\nHashing"
   },
   {
     "objectID": "syllabus.html#course-grade",
