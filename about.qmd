@@ -1,7 +1,5 @@
 ---
 title: "About"
 ---
-This is the website for the Spring 2024 edition of
-**Data Structures and Algorithmic Problem Solving** (56:198:501).
-The course is also cross-listed as **Data Science 501** (56:219:501) and
-**CCIB 531** (56:121:531).
+This is the website for the Spring 2027 edition of
+**Data Structures and Algorithmic Problem Solving** (56:121:531:40) and (56:198:501:40).
